@@ -5,21 +5,21 @@
 class CodeReviewer < Formula
   desc "AI-powered code review CLI for GitLab and GitHub. Uses Vertex AI (Gemini, Claude, Mistral) to analyze diffs and post actionable findings."
   homepage "https://github.com/OpticDiff/code-reviewer"
-  version "0.29.0"
+  version "0.30.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.29.0/code-reviewer_0.29.0_darwin_amd64.tar.gz"
-      sha256 "ed1cf333dad1f6ca83bbf764ca3930de18f2d7aaf015c1802e7db78a151ab9c0"
+      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.30.0/code-reviewer_0.30.0_darwin_amd64.tar.gz"
+      sha256 "ff82dd5a7c32d48c3d67563a29fc24fcbff32b9bb601219f72068e104ae9ea19"
 
       define_method(:install) do
         bin.install "code-reviewer"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.29.0/code-reviewer_0.29.0_darwin_arm64.tar.gz"
-      sha256 "a19fab5c87985df63111c53612dd174cf490c53f74fceec64000ec157359c7e6"
+      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.30.0/code-reviewer_0.30.0_darwin_arm64.tar.gz"
+      sha256 "fa6e5c94ddbbd7b437218f7ca0cb0ebc85bb9d04ad9d32f1f28ffa1c1b7deaf2"
 
       define_method(:install) do
         bin.install "code-reviewer"
@@ -29,15 +29,15 @@ class CodeReviewer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.29.0/code-reviewer_0.29.0_linux_amd64.tar.gz"
-      sha256 "f4b6428fa7886aa70d82f27538bb35741c8cfabefc5dcf45cb6b668b910e4bbe"
+      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.30.0/code-reviewer_0.30.0_linux_amd64.tar.gz"
+      sha256 "a85ee308b08c143c55f2d7c8a134ae75d9bca477256035c003dd268b92606421"
       define_method(:install) do
         bin.install "code-reviewer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.29.0/code-reviewer_0.29.0_linux_arm64.tar.gz"
-      sha256 "08dae08323c7e5abeef1183a0035fa4cb7700267d4faa3f1cc5281ee4f3a8db4"
+      url "https://github.com/OpticDiff/code-reviewer/releases/download/v0.30.0/code-reviewer_0.30.0_linux_arm64.tar.gz"
+      sha256 "a0305d27aec7141e3fedd61ed56fe4fe8d8d8b9738f8b7a924df6f766c5f6edb"
       define_method(:install) do
         bin.install "code-reviewer"
       end
